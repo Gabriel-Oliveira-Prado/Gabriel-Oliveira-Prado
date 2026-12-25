@@ -1,103 +1,31 @@
-<div align="center">
+![Pôr do sol sobre o rio Capibaribe e uma ponte do Recife](assets/recife.png)
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0D1117,45:1F6FEB,100:58A6FF&text=Gabriel%20Oliveira%20Prado&fontColor=F0F6FC&fontSize=38&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20.NET%20%7C%20React&descAlignY=60&animation=fadeIn" alt="Gabriel Oliveira Prado — Full Stack Developer" />
+# Gabriel Oliveira Prado
 
-  <h3>Transformando ideias em produtos digitais completos.</h3>
+Sou desenvolvedor full stack de Pernambuco. Trabalho com **C#**, **.NET**, **React** e **SQL Server**.
 
-  <p>
-    Desenvolvedor full stack focado em aplicações web escaláveis, APIs confiáveis<br />
-    e experiências que unem arquitetura sólida a uma interface bem construída.
-  </p>
-
-  <a href="https://www.linkedin.com/in/gabriel-oliveira-prado">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Gabriel-Oliveira-Prado?tab=repositories">
-    <img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" />
-  </a>
-  <img src="https://img.shields.io/github/followers/Gabriel-Oliveira-Prado?style=for-the-badge&color=1F6FEB&label=SEGUIDORES&logo=github" alt="Seguidores no GitHub" />
-
-</div>
-
-<br />
-
-## Sobre mim
-
-Construo aplicações de ponta a ponta, da modelagem dos dados à experiência final. Meu trabalho combina **C# e .NET no backend**, **React no frontend** e uma atenção constante a segurança, desempenho, testes e observabilidade.
-
-Atualmente, estou aprofundando a criação de **sistemas web** e **APIs REST** com **DDD**, **arquitetura hexagonal** e **MVC**, além de PostgreSQL, automação de qualidade e interfaces responsivas.
+Por dois anos, trabalhei no ERP da Ta&To. Integrei o Google Drive para organizar contratos de clientes e implementei a verificação em duas etapas pelo WhatsApp.
 
 ## Tecnologias
 
-<div align="center">
+<img src="assets/desenvolvimento.png" width="390" alt="C#, .NET, Python, FastAPI, Node.js, React, JavaScript, HTML, CSS e Bootstrap" />
+<img src="assets/dados-e-ferramentas.png" width="390" alt="SQL Server, PostgreSQL, MySQL, SQLite, Redis, Git, GitHub, GitHub Actions, Docker e Vite" />
 
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,js,html,css,python,nodejs,postgres,mysql,sqlite,redis,docker,bootstrap,git,github,githubactions,vite&perline=9&theme=dark" alt="C#, .NET, React, JavaScript, HTML, CSS, Python, Node.js, PostgreSQL, MySQL, SQLite, Redis, Docker, Bootstrap, Git, GitHub, GitHub Actions e Vite" />
+## Projetos
 
-</div>
+**[LinkPulse](https://github.com/Gabriel-Oliveira-Prado/LinkPulse)** — Encurta links, gera QR Codes e [processa cliques em lotes de até 100](https://github.com/Gabriel-Oliveira-Prado/LinkPulse/blob/37cc7d5b2c95a9f90a55740c75a40120d7d5742b/LinkPulse.Server/Services/FilaCliques.cs#L41-L101).
+
+**[CineCatalog](https://github.com/Gabriel-Oliveira-Prado/CineCatalog.Web)** — Mostra em quais serviços de streaming um filme está disponível no Brasil. [API em .NET](https://github.com/Gabriel-Oliveira-Prado/CineCatalog-API)
+
+**[GamePrice](https://github.com/Gabriel-Oliveira-Prado/GamePrice)** — Compara preços de jogos e permite definir um preço-alvo. [API](https://github.com/Gabriel-Oliveira-Prado/GamePrice.Api) · [Coletor em Python](https://github.com/Gabriel-Oliveira-Prado/GamePrice.Scraper)
+
+**[Cerberus](https://github.com/Gabriel-Oliveira-Prado/Cerberus-Frontend)** — Painel para consultar tabelas e gerenciar backups no PostgreSQL e no MySQL. [API em Flask](https://github.com/Gabriel-Oliveira-Prado/Cerberus-Backend)
 
 ## Atividade no GitHub
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabriel-Oliveira-Prado&amp;theme=github_dark" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabriel-Oliveira-Prado&amp;theme=github" alt="Contribuições de Gabriel no GitHub ao longo dos últimos 12 meses e total de repositórios públicos" />
+</picture>
 
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabriel-Oliveira-Prado&theme=github_dark" alt="Contribuições e repositórios públicos de Gabriel" />
-
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gabriel-Oliveira-Prado&theme=github_dark" alt="Estrelas, commits, pull requests e contribuições de Gabriel" />
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gabriel-Oliveira-Prado&theme=github_dark" alt="Linguagens mais usadas nos commits de Gabriel" />
-
-</div>
-
-## Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">LinkPulse</h3>
-      <p align="center"><strong>Encurtador de links com analytics em tempo real</strong></p>
-      <p>Uma aplicação completa com sessões de visitante, contas, dashboards, QR Code, domínios personalizados, cache e processamento durável de cliques. O projeto prioriza segurança, observabilidade e resiliência.</p>
-      <p><code>.NET 10</code> <code>React 19</code> <code>PostgreSQL</code> <code>Redis</code> <code>.NET Aspire</code></p>
-      <p align="center"><a href="https://github.com/Gabriel-Oliveira-Prado/LinkPulse"><strong>Ver repositório</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">CineCatalog</h3>
-      <p align="center"><strong>Catálogo de filmes com API e SPA independentes</strong></p>
-      <p>Ecossistema para explorar filmes, avaliações e favoritos, com autenticação, integração externa, cache e separação clara entre o backend e a experiência web.</p>
-      <p><code>.NET 8</code> <code>EF Core</code> <code>SQL Server</code> <code>React</code> <code>TanStack Query</code></p>
-      <p align="center"><a href="https://github.com/Gabriel-Oliveira-Prado/CineCatalog-API"><strong>API</strong></a> &nbsp;|&nbsp; <a href="https://github.com/Gabriel-Oliveira-Prado/CineCatalog.Web"><strong>Web</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Cerberus</h3>
-      <p align="center"><strong>Painel de administração de bancos de dados</strong></p>
-      <p>Plataforma para conectar, visualizar e administrar PostgreSQL e MySQL, com métricas em tempo real, catálogo estrutural, permissões, integridade e gerenciamento de backups.</p>
-      <p><code>Python</code> <code>Flask</code> <code>SQLAlchemy</code> <code>Vite</code> <code>Socket.IO</code></p>
-      <p align="center"><a href="https://github.com/Gabriel-Oliveira-Prado/Cerberus-Backend"><strong>Backend</strong></a> &nbsp;|&nbsp; <a href="https://github.com/Gabriel-Oliveira-Prado/Cerberus-Frontend"><strong>Frontend</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">GamePrice</h3>
-      <p align="center"><strong>Comparação de preços e ofertas de jogos</strong></p>
-      <p>Projeto dividido em aplicação web, API e scraper, criado para reunir ofertas, facilitar buscas e organizar uma lista de desejos em uma experiência única.</p>
-      <p><code>.NET 9</code> <code>ASP.NET Core MVC</code> <code>FastAPI</code> <code>SQLite</code> <code>Docker</code></p>
-      <p align="center"><a href="https://github.com/Gabriel-Oliveira-Prado/GamePrice"><strong>Web</strong></a> &nbsp;|&nbsp; <a href="https://github.com/Gabriel-Oliveira-Prado/GamePrice.Api"><strong>API</strong></a> &nbsp;|&nbsp; <a href="https://github.com/Gabriel-Oliveira-Prado/GamePrice.Scraper"><strong>Scraper</strong></a></p>
-    </td>
-  </tr>
-</table>
-
-## Como trabalho
-
-- Arquitetura pensada para crescer sem perder clareza.
-- APIs seguras, testáveis e bem documentadas.
-- Interfaces responsivas com foco na experiência de uso.
-- DDD e arquitetura hexagonal para manter as regras de negócio claras e desacopladas da infraestrutura.
-- Observabilidade e desempenho tratados como parte do produto.
-
-## Contato
-
-Estou aberto a conexões, colaborações e oportunidades em desenvolvimento de software. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/gabriel-oliveira-prado) ou explore meus [repositórios](https://github.com/Gabriel-Oliveira-Prado?tab=repositories).
-
-<div align="center">
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0D1117,45:1F6FEB,100:58A6FF" alt="Rodapé decorativo" />
-
-</div>
-
+Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/gabriel-oliveira-prado/).
